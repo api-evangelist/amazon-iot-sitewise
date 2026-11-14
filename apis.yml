@@ -1,8 +1,7 @@
 aid: amazon-iot-sitewise
 name: Amazon IoT SiteWise
-description: AWS IoT SiteWise is a managed service that makes it easy to collect, store, organize, and monitor industrial
-  data at scale. It provides tools to create asset models representing your industrial operations and analyze equipment performance
-  across your facilities.
+description: AWS IoT SiteWise is a managed service that makes it easy to collect, store, organize, and monitor industrial data at scale. It provides
+  tools to create asset models representing your industrial operations and analyze equipment performance across your facilities.
 type: Index
 deliveryModel:
   model: saas
@@ -23,12 +22,13 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-iot-sitewise.png
 tags:
@@ -47,441 +47,62 @@ url: https://raw.githubusercontent.com/api-evangelist/amazon-iot-sitewise/refs/h
 created: '2026-03-16'
 modified: '2026-05-19'
 specificationVersion: '0.23'
-apis:
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-access-policies-api
-  name: Amazon IoT SiteWise Access Policies API
-  description: The Access Policies API from Amazon IoT SiteWise — 2 operation(s) for access policies.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Access Policies
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-access-policies-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-asset-models-api
-  name: Amazon IoT SiteWise Asset Models API
-  description: The Asset Models API from Amazon IoT SiteWise — 3 operation(s) for asset models.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Asset Models
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-asset-models-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-assets-api
-  name: Amazon IoT SiteWise Assets API
-  description: The Assets API from Amazon IoT SiteWise — 8 operation(s) for assets.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Assets
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-assets-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-configuration-api
-  name: Amazon IoT SiteWise Configuration API
-  description: The Configuration API from Amazon IoT SiteWise — 2 operation(s) for configuration.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Configuration
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-configuration-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-dashboards-api
-  name: Amazon IoT SiteWise Dashboards API
-  description: The Dashboards API from Amazon IoT SiteWise — 2 operation(s) for dashboards.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Dashboards
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-dashboards-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-gateways-api
-  name: Amazon IoT SiteWise Gateways API
-  description: The Gateways API from Amazon IoT SiteWise — 4 operation(s) for gateways.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Gateways
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-gateways-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-jobs-api
-  name: Amazon IoT SiteWise Jobs API
-  description: The Jobs API from Amazon IoT SiteWise — 2 operation(s) for jobs.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Job
-  tags_raw:
-  - Jobs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-jobs-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-logging-api
-  name: Amazon IoT SiteWise Logging API
-  description: The Logging API from Amazon IoT SiteWise — 1 operation(s) for logging.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Logging
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-logging-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-portals-api
-  name: Amazon IoT SiteWise Portals API
-  description: The Portals API from Amazon IoT SiteWise — 2 operation(s) for portals.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Portal
-  tags_raw:
-  - Portals
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-portals-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-projects-api
-  name: Amazon IoT SiteWise Projects API
-  description: The Projects API from Amazon IoT SiteWise — 5 operation(s) for projects.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Project
-  tags_raw:
-  - Projects
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-projects-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-properties-api
-  name: Amazon IoT SiteWise Properties API
-  description: The Properties API from Amazon IoT SiteWise — 8 operation(s) for properties.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Properties
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-properties-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-tags-api
-  name: Amazon IoT SiteWise Tags API
-  description: The Tags API from Amazon IoT SiteWise — 2 operation(s) for tags.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-tags-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-time-series-api
-  name: Amazon IoT SiteWise Time Series API
-  description: The Time Series API from Amazon IoT SiteWise — 5 operation(s) for time series.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Time Series
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-time-series-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
-  - type: GettingStarted
-    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
-  - type: Pricing
-    url: https://aws.amazon.com/iot-sitewise/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/iot-sitewise/faqs/
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-actions-api
-  name: Amazon IoT SiteWise Iot Sitewise Actions API
-  description: >-
-    The Iot Sitewise Actions API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise actions.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Actions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-actions-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-applications-api
-  name: Amazon IoT SiteWise Iot Sitewise Applications API
-  description: >-
-    The Iot Sitewise Applications API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise applications.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Applications
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-applications-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-asset-model-interface-relationship-api
-  name: Amazon IoT SiteWise Iot Sitewise Asset Model Interface Relationship API
-  description: >-
-    The Iot Sitewise Asset Model Interface Relationship API from Amazon IoT SiteWise — 1 operation(s)
-    for iot sitewise asset model interface relationship.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Asset Model Interface Relationship
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-asset-model-interface-relationship-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-cancel-api
-  name: Amazon IoT SiteWise Iot Sitewise Cancel API
-  description: >-
-    The Iot Sitewise Cancel API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise cancel.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Cancel
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-cancel-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-composite-models-api
-  name: Amazon IoT SiteWise Iot Sitewise Composite Models API
-  description: >-
-    The Iot Sitewise Composite Models API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise composite
-    models.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Composite Models
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-composite-models-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-computation-models-api
-  name: Amazon IoT SiteWise Iot Sitewise Computation Models API
-  description: >-
-    The Iot Sitewise Computation Models API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise
-    computation models.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Computation Models
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-computation-models-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-data-segments-api
-  name: Amazon IoT SiteWise Iot Sitewise Data Segments API
-  description: >-
-    The Iot Sitewise Data Segments API from Amazon IoT SiteWise — 4 operation(s) for iot sitewise data
-    segments.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Data Segments
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-data-segments-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-dataset-export-jobs-api
-  name: Amazon IoT SiteWise Iot Sitewise Dataset Export Jobs API
-  description: >-
-    The Iot Sitewise Dataset Export Jobs API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise
-    dataset export jobs.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Dataset Export Jobs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-dataset-export-jobs-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-datasets-api
-  name: Amazon IoT SiteWise Iot Sitewise Datasets API
-  description: >-
-    The Iot Sitewise Datasets API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise datasets.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Datasets
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-datasets-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-enrichment-jobs-api
-  name: Amazon IoT SiteWise Iot Sitewise Enrichment Jobs API
-  description: >-
-    The Iot Sitewise Enrichment Jobs API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise enrichment
-    jobs.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Enrichment Jobs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-enrichment-jobs-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-executions-api
-  name: Amazon IoT SiteWise Iot Sitewise Executions API
-  description: >-
-    The Iot Sitewise Executions API from Amazon IoT SiteWise — 4 operation(s) for iot sitewise executions.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Executions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-executions-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-operations-api
-  name: Amazon IoT SiteWise Iot Sitewise Operations API
-  description: >-
-    The Iot Sitewise Operations API from Amazon IoT SiteWise — 12 operation(s) for iot sitewise operations.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-operations-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-pipelines-api
-  name: Amazon IoT SiteWise Iot Sitewise Pipelines API
-  description: >-
-    The Iot Sitewise Pipelines API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise pipelines.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Pipelines
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-pipelines-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-queries-api
-  name: Amazon IoT SiteWise Iot Sitewise Queries API
-  description: >-
-    The Iot Sitewise Queries API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise queries.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Queries
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-queries-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-searches-api
-  name: Amazon IoT SiteWise Iot Sitewise Searches API
-  description: >-
-    The Iot Sitewise Searches API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise searches.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Searches
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-searches-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-tasks-api
-  name: Amazon IoT SiteWise Iot Sitewise Tasks API
-  description: >-
-    The Iot Sitewise Tasks API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise tasks.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Tasks
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-tasks-api-openapi.yml
-- aid: amazon-iot-sitewise:amazon-iot-sitewise-workspaces-api
-  name: Amazon IoT SiteWise Iot Sitewise Workspaces API
-  description: >-
-    The Iot Sitewise Workspaces API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise workspaces.
-  humanURL: https://aws.amazon.com/iot-sitewise/
-  baseURL: https://iotsitewise.amazonaws.com
-  tags:
-  - Iot Sitewise Workspaces
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-iot-sitewise-workspaces-api-openapi.yml
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-iot-sitewise-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-iot-sitewise-rules.yml
+- type: Spectral
+  url: rules/amazon-iot-sitewise-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-iot-sitewise-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-iot-sitewise-data-model.yml
+- type: CLI
+  url: cli/amazon-iot-sitewise-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-iot-sitewise-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-iot-sitewise-conventions.yml
+- type: Conventions
+  url: conventions/amazon-iot-sitewise-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Deprecation
+  url: https://docs.aws.amazon.com/iot-sitewise/latest/appguide/iotsitewise-monitor-availability-change.html
+- type: Lifecycle
+  url: lifecycle/amazon-iot-sitewise-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-iot-sitewise-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-iot-sitewise-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-iot-sitewise-llms.txt
+- type: ToolCrosswalk
+  url: mcp/amazon-iot-sitewise-tool-crosswalk.yml
+- type: MCPServer
+  url: mcp/amazon-iot-sitewise-mcp.yml
+- type: SecurityTxt
+  url: well-known/amazon-iot-sitewise-security.txt
+- type: WellKnown
+  url: well-known/amazon-iot-sitewise-well-known.yml
+- type: Hosts
+  url: hosts/amazon-iot-sitewise-hosts.yml
+- type: Vendors
+  url: vendors/amazon-iot-sitewise-vendors.yml
+- type: SDKs
+  url: packages/amazon-iot-sitewise-packages.yml
+- type: Packages
+  url: packages/amazon-iot-sitewise-packages.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
 - type: Plans
   url: plans/amazon-iot-sitewise-plans-pricing.yml
 - type: RateLimits
@@ -563,8 +184,778 @@ common:
     description: Streams asset property data for real-time analytics.
   - name: Amazon QuickSight
     description: Visualizes SiteWise industrial data in business dashboards.
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
+- type: UsageTerms
+  url: terms/amazon-iot-sitewise-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-iot-sitewise-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-iot-sitewise-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-iot-sitewise-eligibility.yml
+apis:
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-access-policies-api
+  name: Amazon IoT SiteWise Access Policies API
+  description: The Access Policies API from Amazon IoT SiteWise — 2 operation(s) for access policies.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Access Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-access-policies-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-access-policies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-access-policy-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-access-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-access-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-access-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-access-policies-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-asset-models-api
+  name: Amazon IoT SiteWise Asset Models API
+  description: The Asset Models API from Amazon IoT SiteWise — 3 operation(s) for asset models.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Asset Models
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-asset-models-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-model-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-asset-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-asset-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-asset-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-asset-models-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-model-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-assets-api
+  name: Amazon IoT SiteWise Assets API
+  description: The Assets API from Amazon IoT SiteWise — 8 operation(s) for assets.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Assets
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-assets-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-asset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-assets-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-asset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-asset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-batch-disassociate-project-assets-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-configuration-api
+  name: Amazon IoT SiteWise Configuration API
+  description: The Configuration API from Amazon IoT SiteWise — 2 operation(s) for configuration.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Configuration
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-configuration-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-storage-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-storage-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-storage-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-default-encryption-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-default-encryption-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-default-encryption-configuration-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-dashboards-api
+  name: Amazon IoT SiteWise Dashboards API
+  description: The Dashboards API from Amazon IoT SiteWise — 2 operation(s) for dashboards.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Dashboards
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-dashboards-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-dashboard-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-dashboard-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-dashboard-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-dashboards-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-dashboards-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-dashboard-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-gateways-api
+  name: Amazon IoT SiteWise Gateways API
+  description: The Gateways API from Amazon IoT SiteWise — 4 operation(s) for gateways.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Gateways
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-gateways-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-gateway-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-gateway-capability-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-gateway-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-gateway-capability-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-gateway-capability-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-gateway-capability-configuration-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-jobs-api
+  name: Amazon IoT SiteWise Jobs API
+  description: The Jobs API from Amazon IoT SiteWise — 2 operation(s) for jobs.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Job
+  tags_raw:
+  - Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-jobs-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-bulk-import-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-bulk-import-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-bulk-import-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-bulk-import-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-bulk-import-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-bulk-import-job-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-logging-api
+  name: Amazon IoT SiteWise Logging API
+  description: The Logging API from Amazon IoT SiteWise — 1 operation(s) for logging.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Logging
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-logging-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-logging-options-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-logging-options-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-logging-options-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-logging-options-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-portals-api
+  name: Amazon IoT SiteWise Portals API
+  description: The Portals API from Amazon IoT SiteWise — 2 operation(s) for portals.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Portal
+  tags_raw:
+  - Portals
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-portals-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-portal-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-portal-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-portal-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-portal-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-portal-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-portals-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-projects-api
+  name: Amazon IoT SiteWise Projects API
+  description: The Projects API from Amazon IoT SiteWise — 5 operation(s) for projects.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Project
+  tags_raw:
+  - Projects
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-projects-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-project-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-project-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-project-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-projects-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-projects-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-project-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-properties-api
+  name: Amazon IoT SiteWise Properties API
+  description: The Properties API from Amazon IoT SiteWise — 8 operation(s) for properties.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Properties
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-properties-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-get-interpolated-asset-property-values-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-get-asset-property-aggregates-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-tags-api
+  name: Amazon IoT SiteWise Tags API
+  description: The Tags API from Amazon IoT SiteWise — 2 operation(s) for tags.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-tags-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-tag-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-untag-resource-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-time-series-api
+  name: Amazon IoT SiteWise Time Series API
+  description: The Time Series API from Amazon IoT SiteWise — 5 operation(s) for time series.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Time Series
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-time-series-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/APIReference/
+  - type: GettingStarted
+    url: https://docs.aws.amazon.com/iot-sitewise/latest/userguide/getting-started.html
+  - type: Pricing
+    url: https://aws.amazon.com/iot-sitewise/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/iot-sitewise/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-time-series-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-time-series-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-time-series-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-associate-time-series-to-asset-property-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-disassociate-time-series-from-asset-property-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-time-series-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-actions-api
+  name: Amazon IoT SiteWise Iot Sitewise Actions API
+  description: The Iot Sitewise Actions API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise actions.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Actions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-actions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-actions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-execute-action-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-action-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-actions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-action-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-execute-action-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-applications-api
+  name: Amazon IoT SiteWise Iot Sitewise Applications API
+  description: The Iot Sitewise Applications API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise applications.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Applications
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-applications-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-application-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-application-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-applications-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-application-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-asset-model-interface-relationship-api
+  name: Amazon IoT SiteWise Iot Sitewise Asset Model Interface Relationship API
+  description: The Iot Sitewise Asset Model Interface Relationship API from Amazon IoT SiteWise — 1 operation(s) for iot sitewise asset model
+    interface relationship.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Asset Model Interface Relationship
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-asset-model-interface-relationship-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-asset-model-interface-relationship-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-model-interface-relationship-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-asset-model-interface-relationship-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-asset-model-interface-relationship-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-put-asset-model-interface-relationship-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-model-interface-relationship-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-cancel-api
+  name: Amazon IoT SiteWise Iot Sitewise Cancel API
+  description: The Iot Sitewise Cancel API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise cancel.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Cancel
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-cancel-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-cancel-pipeline-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-cancel-enrichment-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-cancel-enrichment-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-cancel-query-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-cancel-query-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-cancel-pipeline-execution-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-composite-models-api
+  name: Amazon IoT SiteWise Iot Sitewise Composite Models API
+  description: The Iot Sitewise Composite Models API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise composite models.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Composite Models
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-composite-models-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-asset-model-composite-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-asset-model-composite-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-composite-model-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-model-composite-model-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-asset-model-composite-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-asset-model-composite-model-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-computation-models-api
+  name: Amazon IoT SiteWise Iot Sitewise Computation Models API
+  description: The Iot Sitewise Computation Models API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise computation models.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Computation Models
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-computation-models-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-computation-model-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-computation-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-computation-model-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-computation-model-data-binding-usages-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-computation-model-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-computation-models-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-data-segments-api
+  name: Amazon IoT SiteWise Iot Sitewise Data Segments API
+  description: The Iot Sitewise Data Segments API from Amazon IoT SiteWise — 4 operation(s) for iot sitewise data segments.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Data Segments
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-data-segments-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-batch-disassociate-data-segments-from-dataset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-batch-associate-data-segments-to-dataset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-batch-delete-dataset-data-segments-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-dataset-data-segments-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-batch-disassociate-data-segments-from-dataset-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-batch-associate-data-segments-to-dataset-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-dataset-export-jobs-api
+  name: Amazon IoT SiteWise Iot Sitewise Dataset Export Jobs API
+  description: The Iot Sitewise Dataset Export Jobs API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise dataset export jobs.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Dataset Export Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-dataset-export-jobs-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-dataset-export-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-dataset-export-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-dataset-export-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-dataset-export-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-dataset-export-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-dataset-export-job-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-datasets-api
+  name: Amazon IoT SiteWise Iot Sitewise Datasets API
+  description: The Iot Sitewise Datasets API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise datasets.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Datasets
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-datasets-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-dataset-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-dataset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-dataset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-datasets-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-dataset-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-datasets-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-enrichment-jobs-api
+  name: Amazon IoT SiteWise Iot Sitewise Enrichment Jobs API
+  description: The Iot Sitewise Enrichment Jobs API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise enrichment jobs.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Enrichment Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-enrichment-jobs-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-enrichment-jobs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-enrichment-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-enrichment-jobs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-enrichment-job-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-enrichment-job-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-enrichment-job-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-executions-api
+  name: Amazon IoT SiteWise Iot Sitewise Executions API
+  description: The Iot Sitewise Executions API from Amazon IoT SiteWise — 4 operation(s) for iot sitewise executions.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Executions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-executions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-pipeline-executions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-execution-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-pipeline-execution-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-start-pipeline-execution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-executions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-pipeline-execution-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-operations-api
+  name: Amazon IoT SiteWise Iot Sitewise Operations API
+  description: The Iot Sitewise Operations API from Amazon IoT SiteWise — 12 operation(s) for iot sitewise operations.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-asset-relationships-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-get-capture-data-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-get-search-results-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-get-query-results-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-invoke-assistant-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-composition-relationships-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-pipelines-api
+  name: Amazon IoT SiteWise Iot Sitewise Pipelines API
+  description: The Iot Sitewise Pipelines API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise pipelines.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Pipelines
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-pipelines-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-pipeline-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-pipeline-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-pipeline-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-pipeline-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-pipeline-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-pipelines-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-queries-api
+  name: Amazon IoT SiteWise Iot Sitewise Queries API
+  description: The Iot Sitewise Queries API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise queries.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Queries
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-queries-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-query-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-execute-query-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-queries-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-start-query-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-execute-query-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-start-query-response-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-searches-api
+  name: Amazon IoT SiteWise Iot Sitewise Searches API
+  description: The Iot Sitewise Searches API from Amazon IoT SiteWise — 3 operation(s) for iot sitewise searches.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Searches
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-searches-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-search-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-start-search-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-searches-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-start-search-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-searches-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-search-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-tasks-api
+  name: Amazon IoT SiteWise Iot Sitewise Tasks API
+  description: The Iot Sitewise Tasks API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise tasks.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Tasks
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-tasks-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-task-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-task-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-task-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-task-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-tasks-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-task-request-schema.json
+- aid: amazon-iot-sitewise:amazon-iot-sitewise-workspaces-api
+  name: Amazon IoT SiteWise Iot Sitewise Workspaces API
+  description: The Iot Sitewise Workspaces API from Amazon IoT SiteWise — 2 operation(s) for iot sitewise workspaces.
+  humanURL: https://aws.amazon.com/iot-sitewise/
+  baseURL: https://iotsitewise.amazonaws.com
+  tags:
+  - Iot Sitewise Workspaces
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-iot-sitewise-workspaces-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-workspace-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-describe-workspace-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-update-workspace-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-delete-workspace-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-list-workspaces-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-iot-sitewise-create-workspace-response-schema.json
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 10
+  pass: local-v6

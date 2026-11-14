@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://aws.amazon.com/iot-sitewise/pricing/
+name: Amazon IoT SiteWise API Plans
 sources:
 - https://aws.amazon.com/iot-sitewise/pricing/
 provenance:
@@ -78,7 +79,7 @@ rate_limit_statements:
 - When ingesting buffered data, you will be charged a minimum of 10MB or 2,000 messages per ingestion
   period
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid
